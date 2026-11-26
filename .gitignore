@@ -1,0 +1,4 @@
+scripts/.env
+*.tar.gz
+*.sha256
+*.sql
